@@ -1,0 +1,14 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/dev/catkin_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages",
+        "/home/dev/Ascend/ascend-toolkit/latest/python/site-packages",
+        "/home/dev/Ascend/ascend-toolkit/latest/opp/built-in/op_impl/ai_core/tbe"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/dev/catkin_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages",
+        "/home/dev/Ascend/ascend-toolkit/latest/python/site-packages",
+        "/home/dev/Ascend/ascend-toolkit/latest/opp/built-in/op_impl/ai_core/tbe"
+    ]
+}
